@@ -1,0 +1,7 @@
+version: 2
+updates:
+  # Mantiene al día las acciones del workflow de releases (actions/checkout, upload-artifact…)
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
